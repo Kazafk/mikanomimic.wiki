@@ -1,0 +1,4 @@
+- Les New Game+ 2 et 3 sont plus rapides que la première partie ; la difficulté ne remonte qu'à partir du quatrième.
+- Le coffre du boss est violet quand il est fermé, mais brun une fois Frieren mordue.
+- Le texte de la bulle « 暗いよ、怖いよ！ » dépend d'une police japonaise présente sur l'appareil.
+- Le simulateur d'équilibrage et les images sources ne sont pas dans le dépôt.

@@ -1,0 +1,7 @@
+- **Achat automatique** : achète en continu l'amélioration la moins chère.
+- **Achat par ×1, ×10 ou max**.
+- **Progression hors-ligne** : jusqu'à 2 h d'absence sont rattrapées au retour, avec un résumé.
+- **Son et vibrations** : désactivés par défaut.
+- **Partager mon score** : copie un résumé de la partie.
+- **Deux thèmes**, clair et sombre, selon le réglage du système.
+- **Mise en page adaptative** : une colonne sur téléphone, deux sur tablette et ordinateur, trois sur grand écran.

@@ -1,0 +1,4 @@
+- **Illustrations** : générées par IA avec Gemini, puis détourées, découpées et animées à la main en CSS.
+- **Code** : écrit avec l'aide de Claude Code.
+- **Polices** : Cormorant Garamond et Alegreya Sans (Google Fonts).
+- ***Frieren*** (*Sōsō no Frieren*) appartient à ses ayants droit. Ce projet est un jeu de fan, non officiel et non commercial.
