@@ -1,5 +1,5 @@
 - **Un seul fichier** : HTML, CSS et JavaScript, sans bibliothèque ni étape de compilation. Les images sont intégrées en WebP encodé en base64.
 - **Boucle de jeu** : un pas toutes les 100 ms, calculé sur le temps réellement écoulé. Quand l'onglet est en arrière-plan ou fermé, le temps manquant est rejoué par pas de 0,25 s, sans effets visuels.
-- **Scène** : un SVG qui assemble des images découpées en pièces (couvercle, base, crocs, Frieren, grimoire, bulle). Les animations sont en CSS : le couvercle se soulève, Frieren plonge dans la gueule, puis deux poses alternent pendant qu'elle se débat.
+- **Scène** : un SVG qui assemble des images découpées en pièces (couvercle, base, crocs, Frieren, grimoire, bulle, torches). Les animations sont en CSS : le couvercle se soulève, Frieren plonge dans la gueule, puis deux poses alternent pendant qu'elle se débat.
 - **Affichage** : chaque texte et chaque barre n'est réécrit que si sa valeur a changé.
 - **Accessibilité** : bouton d'action au clavier, annonces du journal de combat, respect du réglage « réduire les animations ».

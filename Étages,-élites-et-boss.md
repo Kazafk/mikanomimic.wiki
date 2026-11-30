@@ -1,4 +1,4 @@
-- **Étages** : on monte d'un étage tous les 4 mimics vaincus, à condition que Frieren termine le combat avec au moins 80 % de ses PV. Les mimics gagnent 25 % de PV et 20 % de dégâts par étage, et rapportent 20 % d'or en plus.
+- **Étages** : on monte d'un étage tous les 4 mimics vaincus, à condition que Frieren termine le combat avec au moins 80 % de ses PV. Un mimic vaincu avant sa première morsure fait monter d'un étage tout de suite. Les mimics gagnent 25 % de PV et de dégâts par étage, et rapportent 25 % d'or en plus.
 - **Élites** : à partir de l'étage 2, un mimic sur dix est un « Mimic de l'ère de Flamme » : 6 fois plus de PV, 30 % de dégâts en plus, 10 fois plus d'or.
-- **Boss** : tous les 10 étages, un grand mimic garde le passage (20 fois plus de PV, 2 fois plus de dégâts, 25 fois plus d'or). Le vaincre pour la première fois donne +2 points de chance. Après un échec, il faut gagner 8 combats avant de retenter, puis 16, 32 et 64 au plus.
+- **Boss** : tous les 10 étages, un grand mimic garde le passage (20 fois plus de PV, 2 fois plus de dégâts, 25 fois plus d'or). Le vaincre pour la première fois donne +1,5 point de chance. Après un échec, il faut gagner 8 combats avant de retenter, puis 16, 32 et 64 au plus.
 - **Décor** : le donjon change de teinte tous les 10 étages.
