@@ -1,4 +1,6 @@
-À 100 % de chance, l'aventure repart : le grimoire et l'étage reviennent à zéro, les mimics deviennent 12 fois plus coriaces et généreux à chaque boucle. L'équipe, ses niveaux et l'or sont conservés.
+À 100 % de chance, l'aventure repart : l'équipe, l'or, le grimoire et l'étage reviennent à zéro, et les mimics deviennent 2 fois plus coriaces et généreux à chaque boucle. Seul Stark reste, au niveau 1, pour rouvrir les coffres. Les bénédictions et les succès sont conservés.
+
+Comme les prix repartent de zéro avec l'équipe, l'or sert tout au long de chaque boucle.
 
 À chaque boucle, on choisit une **bénédiction permanente** parmi trois tirées au hasard :
 

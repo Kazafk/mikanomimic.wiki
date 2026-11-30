@@ -1,5 +1,5 @@
 - **Grands nombres** : k, M, Md, puis puissances de dix (1,01×10²⁷). Le revenu d'or par seconde est affiché sous le total.
-- **Achat automatique** : achète en continu l'amélioration la moins chère.
+- **Achat automatique** : achète en continu l'amélioration la moins chère ; après une défaite, il renforce d'abord les PV (le steak d'Eisen).
 - **Achat par ×1, ×10 ou max**.
 - **Progression hors-ligne** : jusqu'à 2 h d'absence sont rattrapées au retour, avec un résumé.
 - **Son et vibrations** : désactivés par défaut.
